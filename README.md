@@ -1,5 +1,6 @@
- <div align="center">
-  <img src="./assets/glenda.svg" alt="glenda" width="220">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/peristeric/peristeric/main/assets/glenda.svg" width="220">
+</p>
   <br>
   <samp>peristeric</samp>
   <br>
