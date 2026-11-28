@@ -1,5 +1,5 @@
  <div align="center">
-  <img src="assets/spaceglenda.svg" width="130" alt="glenda">
+  <img src="./assets/glenda.svg" alt="glenda" width="220">
   <br>
   <samp>peristeric</samp>
   <br>
